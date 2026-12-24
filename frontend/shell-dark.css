@@ -1,0 +1,316 @@
+/* GENERADO: ajustes del modo oscuro para las pantallas de los módulos.
+   Se creó leyendo los estilos de cada pantalla (fondos blancos/claros, textos oscuros y bordes claros).
+   No editar a mano: se regenera con tools/gen_dark.py. */
+html[data-tema="oscuro"] #categoriasCheckboxes{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] #direccionEntregaSelect{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] #modalMapaSucursal .mapa-suc-footer{background-color:var(--ps-card) !important;border-top:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] #modalMapaSucursal .mapa-suc-header{background-color:var(--ps-card) !important;border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] #permisosContainer::-webkit-scrollbar-track{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .alert-distribucion{background-color:color-mix(in srgb, #e7f3ff 20%, transparent) !important;}
+html[data-tema="oscuro"] .alerta-proximo{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;color:color-mix(in srgb, #856404 42%, white) !important;}
+html[data-tema="oscuro"] .alerta-vencido{background-color:color-mix(in srgb, #f8d7da 20%, transparent) !important;color:color-mix(in srgb, #721c24 42%, white) !important;}
+html[data-tema="oscuro"] .autorizacion-pendiente{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;}
+html[data-tema="oscuro"] .badge-cat{background-color:color-mix(in srgb, #eaf1f8 20%, transparent) !important;color:color-mix(in srgb, #1565c0 42%, white) !important;}
+html[data-tema="oscuro"] .badge-cobertura.media{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .badge-correcto{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .badge-danger{background-color:color-mix(in srgb, #f8d7da 20%, transparent) !important;color:color-mix(in srgb, #721c24 42%, white) !important;}
+html[data-tema="oscuro"] .badge-delivery-pendiente{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .badge-diferencia{background-color:color-mix(in srgb, #fdeaea 20%, transparent) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .badge-itbis.aplica{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;color:color-mix(in srgb, #856404 42%, white) !important;}
+html[data-tema="oscuro"] .badge-itbis.exento{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #155724 42%, white) !important;}
+html[data-tema="oscuro"] .badge-modal-active{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #155724 42%, white) !important;}
+html[data-tema="oscuro"] .badge-modal-inactive{background-color:color-mix(in srgb, #f8d7da 20%, transparent) !important;color:color-mix(in srgb, #721c24 42%, white) !important;}
+html[data-tema="oscuro"] .badge-pendiente{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .badge-pendiente-recibir{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .badge-portal{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .badge-rol{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .badge-st{background-color:color-mix(in srgb, #eaf1f8 20%, transparent) !important;color:color-mix(in srgb, #1e7e34 42%, white) !important;}
+html[data-tema="oscuro"] .badge-success{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #155724 42%, white) !important;}
+html[data-tema="oscuro"] .bg-disponible{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .bg-en_camino{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;}
+html[data-tema="oscuro"] .bg-en_descanso{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .bg-fuera_turno{background-color:color-mix(in srgb, #fdeaea 20%, transparent) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .bg-light{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .breadcrumb-bar{background-color:var(--ps-card) !important;border-bottom:1px solid var(--ps-border) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .btn-cancelar{border:1.5px solid var(--ps-border) !important;color:color-mix(in srgb, #64748b 42%, white) !important;background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .btn-cancelar:hover{background-color:var(--ps-card) !important;border-color:var(--ps-border) !important;background-color:var(--ps-card-2) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .btn-eliminar-item{color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .btn-light{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .btn-light:hover{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .btn-outline-consultar{color:color-mix(in srgb, #1067b9 42%, white) !important;}
+html[data-tema="oscuro"] .btn-outline-primary{color:color-mix(in srgb, #1067b9 42%, white) !important;}
+html[data-tema="oscuro"] .btn-outline-retorno{color:color-mix(in srgb, #198754 42%, white) !important;}
+html[data-tema="oscuro"] .btn-quitar-filtros{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .btn-quitar-filtros:hover{background-color:var(--ps-card-2) !important;border-color:var(--ps-border) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .btn-reintentar{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .cantidad-input{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .card{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .card-body .form-control{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .card-cuerpo{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .card-d{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .card-descripcion{color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .card-detalles{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .card-fecha{color:color-mix(in srgb, #052996 42%, white) !important;background-color:color-mix(in srgb, #e8f5e9 20%, transparent) !important;}
+html[data-tema="oscuro"] .card-header{border-bottom:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .card-imagen{background-color:var(--ps-card-2) !important;}
+html[data-tema="oscuro"] .card-metricas{border-top:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .card-modern{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .categoria-bebe{background-color:color-mix(in srgb, #fce7f3 20%, transparent) !important;color:color-mix(in srgb, #db2777 42%, white) !important;}
+html[data-tema="oscuro"] .categoria-medico{background-color:color-mix(in srgb, #e0f2fe 20%, transparent) !important;color:color-mix(in srgb, #0284c7 42%, white) !important;}
+html[data-tema="oscuro"] .categoria-ortopedia{background-color:color-mix(in srgb, #fef3c7 20%, transparent) !important;}
+html[data-tema="oscuro"] .cerrar{color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .cerrar:hover{color:color-mix(in srgb, #dc2626 42%, white) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .checkbox-container input[type="checkbox"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .chip{border:1.5px solid var(--ps-border) !important;background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .chip-filtro{border:1.5px solid var(--ps-border) !important;background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .close:hover{color:color-mix(in srgb, #1e293b 42%, white) !important;}
+html[data-tema="oscuro"] .color-preview{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .config-card{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .config-card-header{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .config-card-header h5{color:color-mix(in srgb, #1a1e2b 42%, white) !important;}
+html[data-tema="oscuro"] .config-card-header h5 i{color:color-mix(in srgb, #0d6efd 42%, white) !important;}
+html[data-tema="oscuro"] .config-group .form-control{color:var(--ps-text) !important;background-color:var(--ps-card) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .config-group .form-select{color:var(--ps-text) !important;background-color:var(--ps-card) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .config-group .form-text{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .config-group label{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .config-tab{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .config-tab:hover{background-color:var(--ps-card) !important;color:color-mix(in srgb, #0d6efd 42%, white) !important;}
+html[data-tema="oscuro"] .config-tabs{border-bottom:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .consulta-container{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .consulta-container h2{color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .contacto-item{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .data-table tbody tr:hover{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .data-table td{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .delivery-card{background-color:color-mix(in srgb, #e7f3ff 20%, transparent) !important;}
+html[data-tema="oscuro"] .delivery-info{background-color:color-mix(in srgb, #e3f2fd 20%, transparent) !important;}
+html[data-tema="oscuro"] .detalle-item{border-bottom:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .detalle-item .detalle-valor{color:color-mix(in srgb, #1e293b 42%, white) !important;}
+html[data-tema="oscuro"] .detalle-item label{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .detalle-item:hover{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .direccion-card{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .direccion-item{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .empresa h2{color:color-mix(in srgb, #0d6efd 42%, white) !important;color:color-mix(in srgb, #198754 42%, white) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .empresa p{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .empresa-card{background-color:var(--ps-card) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .empresas-wrapper{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .filters{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .filtro-busqueda{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .filtro-group input{border:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .filtro-group label{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .filtro-group select{border:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .filtros{background-color:var(--ps-card) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .filtros input[type="text"]{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .filtros label{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .filtros select{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .filtros-bar{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .filtros-card{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .footer{color:var(--ps-soft) !important;border-top:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .form-check-input{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .form-control{border:1.5px solid var(--ps-border) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .form-control-modern{border:2px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .form-control-modern:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .form-select{border:1.5px solid var(--ps-border) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .glass-card{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .grid-inputs input{border:2px solid var(--ps-border) !important;background-color:var(--ps-card) !important;border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .grid-inputs input:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .grid-inputs input[type="file"]{background-color:var(--ps-card) !important;border:2px dashed var(--ps-border) !important;}
+html[data-tema="oscuro"] .grid-inputs label{color:color-mix(in srgb, #334155 42%, white) !important;}
+html[data-tema="oscuro"] .grid-inputs select{border:2px solid var(--ps-border) !important;background-color:var(--ps-card) !important;border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .grid-inputs select:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .grid-inputs textarea{border:2px solid var(--ps-border) !important;background-color:var(--ps-card) !important;border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .grid-inputs textarea:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .hab-badge{background-color:color-mix(in srgb, #eaf1f8 20%, transparent) !important;color:color-mix(in srgb, #1e7e34 42%, white) !important;}
+html[data-tema="oscuro"] .hab-mini{background-color:color-mix(in srgb, #eaf1f8 20%, transparent) !important;color:color-mix(in srgb, #1e7e34 42%, white) !important;color:color-mix(in srgb, #1f5c99 42%, white) !important;}
+html[data-tema="oscuro"] .header-info{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .header-title p{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .hv-filtros-bar{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .info-cliente-vendedor{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .info-item{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .info-label{color:color-mix(in srgb, #0d6efd 42%, white) !important;color:color-mix(in srgb, #198754 42%, white) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .info-lote{background-color:var(--ps-card) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .input-group .form-control{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .invalid-feedback{color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .kpi-card{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .main-content-rentabilidad{background-color:var(--ps-card-2) !important;}
+html[data-tema="oscuro"] .met-cant-row{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .met-info-label{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .met-info-row{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .met-info-val{color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .met-map-wrap{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .met-producto-item{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .met-radio-card{border:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .met-radio-card.sel-exitosa{background-color:color-mix(in srgb, #f0fff4 20%, transparent) !important;}
+html[data-tema="oscuro"] .met-radio-card.sel-fallida{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .met-radio-card:hover{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .met-warn{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;color:color-mix(in srgb, #7a5300 42%, white) !important;}
+html[data-tema="oscuro"] .metrica:not(:last-child){border-right:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .modal .modal-content{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal .modal-content h3{color:color-mix(in srgb, #1e293b 42%, white) !important;}
+html[data-tema="oscuro"] .modal .modal-content input:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal .modal-content input[type="text"]{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal .modal-content label{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .modal .modal-content textarea{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal .modal-content textarea:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-contenido{background-color:var(--ps-card) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .modal-contenido h2{color:color-mix(in srgb, #1e293b 42%, white) !important;border-bottom:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .modal-content{background-color:var(--ps-card) !important;color:color-mix(in srgb, #334155 42%, white) !important;}
+html[data-tema="oscuro"] .modal-content .checkbox-label{color:color-mix(in srgb, #334155 42%, white) !important;}
+html[data-tema="oscuro"] .modal-content h3{color:color-mix(in srgb, #1e293b 42%, white) !important;}
+html[data-tema="oscuro"] .modal-content input:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-content input[type="text"]{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-content label{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .modal-content select{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-content select:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-content textarea{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-content textarea:focus{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-content::-webkit-scrollbar-track{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-detalle .modal-content{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-detalle .modal-content::-webkit-scrollbar-track{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-footer{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .modal-header{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .nombre-empresa{color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .nombre-producto{color:color-mix(in srgb, #1e293b 42%, white) !important;}
+html[data-tema="oscuro"] .page-arrow{background-color:var(--ps-card) !important;border:1px solid var(--ps-border) !important;color:color-mix(in srgb, #198754 42%, white) !important;}
+html[data-tema="oscuro"] .page-label{color:var(--ps-text) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .pagination-custom .page-item .page-link{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .pagination-custom .page-item.active .page-link{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .pagination-custom .page-item:not(.active):hover .page-link{background-color:var(--ps-card-2) !important;color:color-mix(in srgb, #198754 42%, white) !important;color:color-mix(in srgb, #0d6efd 42%, white) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .pagination-mini{background-color:var(--ps-card) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .pago-item{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .precio{color:color-mix(in srgb, #28a745 42%, white) !important;}
+html[data-tema="oscuro"] .preview-imagen img{background-color:var(--ps-card) !important;border:2px solid var(--ps-border) !important;border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .producto-card{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .producto-card .nombre{color:color-mix(in srgb, #2c3e50 42%, white) !important;}
+html[data-tema="oscuro"] .producto-card .precio{color:color-mix(in srgb, #28a745 42%, white) !important;}
+html[data-tema="oscuro"] .producto-card .stock{background-color:var(--ps-card-2) !important;}
+html[data-tema="oscuro"] .producto-card .stock.bajo{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;color:color-mix(in srgb, #856404 42%, white) !important;}
+html[data-tema="oscuro"] .producto-card .stock.critico{background-color:color-mix(in srgb, #f8d7da 20%, transparent) !important;color:color-mix(in srgb, #721c24 42%, white) !important;}
+html[data-tema="oscuro"] .producto-card:hover{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .producto-devuelto-info{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .productos-asociados h4{color:color-mix(in srgb, #1e293b 42%, white) !important;border-bottom:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .productos-table td{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .productos-table th{background-color:var(--ps-card) !important;color:color-mix(in srgb, #475569 42%, white) !important;}
+html[data-tema="oscuro"] .productos-table tr:hover{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .productos-wrapper{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .recepcion-producto{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .resumen-card{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .resumen-linea{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .resumen-linea.total{color:color-mix(in srgb, #28a745 42%, white) !important;}
+html[data-tema="oscuro"] .roles-form-centrado{color:var(--ps-text) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .seguro-info{background-color:color-mix(in srgb, #e7f3ff 20%, transparent) !important;}
+html[data-tema="oscuro"] .slider{background-color:var(--ps-card-2) !important;}
+html[data-tema="oscuro"] .slider:before{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .st-ASIGNADA{background-color:color-mix(in srgb, #e0e7ff 20%, transparent) !important;color:color-mix(in srgb, #4338ca 42%, white) !important;}
+html[data-tema="oscuro"] .st-CANCELADA{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .st-DAÑADO{background-color:color-mix(in srgb, #fdeaea 20%, transparent) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .st-DEVUELTA{background-color:color-mix(in srgb, #f8d7da 20%, transparent) !important;color:color-mix(in srgb, #842029 42%, white) !important;}
+html[data-tema="oscuro"] .st-DISPONIBLE{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .st-ENTREGADA{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;color:color-mix(in srgb, #1e7e34 42%, white) !important;color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .st-EN_CAMINO{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;}
+html[data-tema="oscuro"] .st-EN_USO{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;}
+html[data-tema="oscuro"] .st-FALLIDA{background-color:color-mix(in srgb, #fdeaea 20%, transparent) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .st-FUERA_DE_TURNO{background-color:var(--ps-card-2) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .st-HOSPITALIZADO{background-color:color-mix(in srgb, #fdeaea 20%, transparent) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .st-INACTIVO{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .st-INTERRUMPIDA{background-color:color-mix(in srgb, #fdeaea 20%, transparent) !important;color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .st-LICENCIA_MEDICA{background-color:color-mix(in srgb, #f3e5f5 20%, transparent) !important;color:color-mix(in srgb, #7b1fa2 42%, white) !important;}
+html[data-tema="oscuro"] .st-LUTO{background-color:var(--ps-card-2) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .st-OTRO{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .st-PARCIAL{background-color:color-mix(in srgb, #ffe8cc 20%, transparent) !important;color:color-mix(in srgb, #b35c00 42%, white) !important;}
+html[data-tema="oscuro"] .st-PENDIENTE{background-color:color-mix(in srgb, #eaf1f8 20%, transparent) !important;color:color-mix(in srgb, #1565c0 42%, white) !important;}
+html[data-tema="oscuro"] .st-REPROGRAMADA{background-color:color-mix(in srgb, #e9d8fd 20%, transparent) !important;color:color-mix(in srgb, #6b21a8 42%, white) !important;}
+html[data-tema="oscuro"] .st-TALLER{background-color:color-mix(in srgb, #e0e7ff 20%, transparent) !important;color:color-mix(in srgb, #4338ca 42%, white) !important;}
+html[data-tema="oscuro"] .st-VACACIONES{background-color:color-mix(in srgb, #d6e8f8 20%, transparent) !important;color:color-mix(in srgb, #1565c0 42%, white) !important;}
+html[data-tema="oscuro"] .stat{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .stat .l{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .stat-card{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .stat-card .l{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .stat-entrega{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .stat-entrega .l{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .stat-entregadas .material-symbols-rounded{color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .stat-entregadas .v{color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .stat-icon{background-color:color-mix(in srgb, #eaf1f8 20%, transparent) !important;color:color-mix(in srgb, #1565c0 42%, white) !important;}
+html[data-tema="oscuro"] .stat-icon .material-symbols-rounded{color:color-mix(in srgb, #1067b9 42%, white) !important;}
+html[data-tema="oscuro"] .stat-info h3{color:color-mix(in srgb, #1e293b 42%, white) !important;}
+html[data-tema="oscuro"] .stat-info p{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .stat-lbl{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .stat-pendientes .material-symbols-rounded{color:color-mix(in srgb, #1565c0 42%, white) !important;}
+html[data-tema="oscuro"] .stat-pendientes .v{color:color-mix(in srgb, #1565c0 42%, white) !important;}
+html[data-tema="oscuro"] .stat-problemas .material-symbols-rounded{color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .stat-problemas .v{color:color-mix(in srgb, #dc3545 42%, white) !important;}
+html[data-tema="oscuro"] .subpermisos{border-left:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .switch-text{color:color-mix(in srgb, #334155 42%, white) !important;}
+html[data-tema="oscuro"] .tab-btn{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .tab-btn:hover{background-color:var(--ps-card-2) !important;color:color-mix(in srgb, #28a745 42%, white) !important;}
+html[data-tema="oscuro"] .tabla-carrito th{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .tabla-resultado tbody tr:hover{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .tabla-resultado td{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .tabla-resultado th{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .tabla-resultado thead{background-color:var(--ps-card-2) !important;}
+html[data-tema="oscuro"] .table thead th{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .table-container{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .table-custom tbody tr{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .table-custom thead{background-color:var(--ps-card) !important;color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .table-pagos tbody td{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .table-pagos thead th{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;border-bottom:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .table-ventas tbody td{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .table-ventas thead th{background-color:var(--ps-card) !important;color:var(--ps-soft) !important;border-bottom:2px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .table-wrapper h3{color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .tarjeta-repartidor{border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .tarjeta-repartidor.selected{background-color:color-mix(in srgb, #eafaf0 20%, transparent) !important;background-color:color-mix(in srgb, #e7fbff 20%, transparent) !important;}
+html[data-tema="oscuro"] .tarjeta-repartidor:hover{background-color:color-mix(in srgb, #f0fff4 20%, transparent) !important;background-color:color-mix(in srgb, #f0fdff 20%, transparent) !important;}
+html[data-tema="oscuro"] .text-dark{color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .text-success{color:color-mix(in srgb, #28a745 42%, white) !important;}
+html[data-tema="oscuro"] .texto-seguro{color:color-mix(in srgb, #007bff 42%, white) !important;}
+html[data-tema="oscuro"] .tile-accion{border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .tile-contingencia{border:1.5px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .titulo{background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;}
+html[data-tema="oscuro"] .titulo-con-icono{color:color-mix(in srgb, #198754 42%, white) !important;}
+html[data-tema="oscuro"] .tooltip-value{border-bottom:1px dotted var(--ps-border) !important;}
+html[data-tema="oscuro"] code{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] h1{color:color-mix(in srgb, #0d6efd 42%, white) !important;color:color-mix(in srgb, #28a745 42%, white) !important;color:color-mix(in srgb, #198754 42%, white) !important;}
+html[data-tema="oscuro"] input[type="text"]{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] td{border-bottom:1px solid var(--ps-border) !important;border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] td a{color:color-mix(in srgb, #e74c3c 42%, white) !important;}
+html[data-tema="oscuro"] td a:hover{color:color-mix(in srgb, #c0392b 42%, white) !important;}
+html[data-tema="oscuro"] textarea[name="descripcion"]{border:1px solid var(--ps-border) !important;background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] th{border-bottom:1px solid var(--ps-border) !important;border:1px solid var(--ps-border) !important;background-color:color-mix(in srgb, #ffc107 20%, transparent) !important;color:var(--ps-text) !important;background-color:var(--ps-card-2) !important;}
+html[data-tema="oscuro"] tr:nth-child(even){background-color:var(--ps-card) !important;}
+/* estilos escritos directamente en el HTML (atributo style) */
+html[data-tema="oscuro"] .ps-main [style*="background-color: #f8f9fa"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background-color:#f8f9fa"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background: #e0f2fe"]{background-color:color-mix(in srgb, #e0f2fe 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background: #f1f5f9"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#D4EDDA"]{background-color:color-mix(in srgb, #d4edda 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#EAF1F8"]{background-color:color-mix(in srgb, #eaf1f8 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#F5F5F5"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#FFF3CD"]{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#FFF9E6"]{background-color:color-mix(in srgb, #fff9e6 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#e7f1ff"]{background-color:color-mix(in srgb, #e7f1ff 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#e8f5e9"]{background-color:color-mix(in srgb, #e8f5e9 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#e8f5ee"]{background-color:color-mix(in srgb, #e8f5ee 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#e9ecef"]{background-color:var(--ps-card-2) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#f0f0f0"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#f8f9fa"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#fff"]{background-color:var(--ps-card) !important;}
+html[data-tema="oscuro"] .ps-main [style*="background:#fff3cd"]{background-color:color-mix(in srgb, #fff3cd 20%, transparent) !important;}
+html[data-tema="oscuro"] .ps-main [style*="border-bottom:1px solid #ddd"]{border-bottom:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .ps-main [style*="border-top: 1px solid #e9ecef"]{border-top:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .ps-main [style*="border-top:1px solid #dee2e6"]{border-top:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .ps-main [style*="border: 3px solid rgba(255,255,255,0.5)"]{border:3px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .ps-main [style*="border:1px solid #dee2e6"]{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .ps-main [style*="border:1px solid #e2e8f0"]{border:1px solid var(--ps-border) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color: #0284c7"]{color:color-mix(in srgb, #0284c7 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color: #17a2b8"]{color:color-mix(in srgb, #17a2b8 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color: #28a745"]{color:color-mix(in srgb, #28a745 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color: #334155"]{color:color-mix(in srgb, #334155 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color: #64748b"]{color:color-mix(in srgb, #64748b 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color: #dc2626"]{color:color-mix(in srgb, #dc2626 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#1565C0"]{color:color-mix(in srgb, #1565c0 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#198754"]{color:color-mix(in srgb, #198754 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#1e7e34"]{color:color-mix(in srgb, #1e7e34 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#28a745"]{color:color-mix(in srgb, #28a745 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#2E8B57"]{color:color-mix(in srgb, #2e8b57 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#7B1FA2"]{color:color-mix(in srgb, #7b1fa2 42%, white) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#888"]{color:var(--ps-soft) !important;}
+html[data-tema="oscuro"] .ps-main [style*="color:#DC3545"]{color:color-mix(in srgb, #dc3545 42%, white) !important;}

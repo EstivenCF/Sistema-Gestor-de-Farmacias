@@ -1,0 +1,5 @@
+# Aquí solo van fotos de perfil: nunca se ejecuta código desde esta carpeta.
+<FilesMatch "\.(php|phtml|phar|html?|js)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
